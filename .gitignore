@@ -1,0 +1,16 @@
+# Java
+target/
+*.log
+
+# IDEs
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Docker volumes (if any)
+mysql_data/
+
+# Environment files
+.env
